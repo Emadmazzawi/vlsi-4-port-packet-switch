@@ -1,0 +1,33 @@
+Dashboard
+
+Date: Wed Jan  7 11:04:16 2026
+
+User: emadmazzawi
+
+Version: X-2025.06-1
+Command line: urg -dir simv.vdb -format text 
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH GROUP  
+ 83.02  94.76  68.07  83.76  66.67  84.88 100.00 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME        
+ 79.63  94.76  68.07  83.76  66.67  84.88 switch_test 
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 79.35  96.17  67.44  83.87  66.67  82.61 
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary 
+SCORE  INST SCORE WEIGHT 
+100.00 100.00     1      

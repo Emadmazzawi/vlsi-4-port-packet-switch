@@ -1,0 +1,22 @@
+Dashboard
+
+Date: Tue Jan  6 22:09:45 2026
+
+User: emadmazzawi
+
+Version: X-2025.06-1
+Command line: urg -dir simv.vdb -format text 
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  GROUP  
+100.00 100.00 
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary 
+SCORE  INST SCORE WEIGHT 
+100.00 100.00     1     
+

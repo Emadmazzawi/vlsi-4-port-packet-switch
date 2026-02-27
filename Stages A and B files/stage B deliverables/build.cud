@@ -1,0 +1,22 @@
+# The Compilation Unit Definition (CUD) is where files and folders that make the compilation unit are specified.
+# The following can be specified directly (without any flags):
+#    Verilog source files
+#    Other CUD files (this allows hierarchical structures)
+#    Folders (results in all of its member Verilog source files being added to the compilation unit)
+# Paths can be relative to project roots, relative to the working directory, or absolute.
+# Each path or command, should be in a separate line.
++incdir+.
+
+packet_pkg.sv
+port_if.sv
+
+fifo_unit.sv
+switch_port.sv
+
+router.sv
+arbiter_rr.sv
+output_mux.sv
+switch_4port.sv
+
+switch_test.sv
+switch_assertions.sv

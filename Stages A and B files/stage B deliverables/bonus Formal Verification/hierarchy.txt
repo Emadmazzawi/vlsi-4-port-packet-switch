@@ -1,0 +1,77 @@
+Design Hierarchy
+
+
+----------------
+SCORE  LINE   COND   TOGGLE FSM    BRANCH             
+ 79.63  94.76  68.07  83.76  66.67  84.88 switch_test 
+  
+  ----------------
+  SCORE  LINE   COND   TOGGLE FSM    BRANCH     
+   79.67  94.62  68.29  83.03  66.67  85.71 dut 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH        
+     82.26 100.00  60.00  83.33 --      85.71 u_arb0 
+     82.26 100.00  60.00  83.33 --      85.71 u_arb1 
+     82.26 100.00  60.00  83.33 --      85.71 u_arb2 
+     82.26 100.00  60.00  83.33 --      85.71 u_arb3 
+    100.00 100.00 --     100.00 --     100.00 u_mux0 
+    100.00 100.00 --     100.00 --     100.00 u_mux1 
+    100.00 100.00 --     100.00 --     100.00 u_mux2 
+    100.00 100.00 --     100.00 --     100.00 u_mux3 
+     78.18  90.57  69.44  80.90  66.67  83.33 u_p0   
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+       80.93 100.00  63.64  78.82 --      81.25 fifo 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH            
+         75.00 --     --      75.00 --     --     u_sva_fifo 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+     78.18  90.57  69.44  80.90  66.67  83.33 u_p1 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+       80.93 100.00  63.64  78.82 --      81.25 fifo 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH            
+         75.00 --     --      75.00 --     --     u_sva_fifo 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+     78.18  90.57  69.44  80.90  66.67  83.33 u_p2 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+       80.93 100.00  63.64  78.82 --      81.25 fifo 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH            
+         75.00 --     --      75.00 --     --     u_sva_fifo 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+     77.97  90.57  69.44  79.86  66.67  83.33 u_p3 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+       80.63 100.00  63.64  77.65 --      81.25 fifo 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH            
+         66.67 --     --      66.67 --     --     u_sva_fifo 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH          
+    100.00 100.00 --     --     --     --     u_router 
+  
+  ----------------
+  SCORE  LINE   COND   TOGGLE FSM    BRANCH       
+   87.50 --     --      87.50 --     --     port0 
+   87.50 --     --      87.50 --     --     port1 
+   87.50 --     --      87.50 --     --     port2 
+   87.50 --     --      87.50 --     --     port3 

@@ -1,0 +1,59 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : switch_4port
+Version: W-2024.09-SP3
+Date   : Sun Jan 18 17:16:35 2026
+****************************************
+
+  Startpoint: u_p3_fifo_pop_ptr_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: p1_target_out[1] (output port clocked by clk)
+  Mode: FUNC
+  Corner: Slow
+  Scenario: FUNC_Slow
+  Path Group: **reg2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  u_p3_fifo_pop_ptr_reg_1_/CLK (SDFFARX1_LVT)      0.00      0.00 r
+  u_p3_fifo_pop_ptr_reg_1_/Q (SDFFARX1_LVT)        0.29      0.29 r
+  ctmi_208614/Y (AND3X1_HVT)                       1.60      1.89 r
+  ctmi_208630/Y (AND2X1_HVT)                       1.32      3.21 r
+  HFSBUF_428_23724/Y (NBUFFX8_HVT)                 0.39      3.60 r
+  HFSBUF_159_23722/Y (NBUFFX8_HVT)                 0.26      3.86 r
+  ctmi_209547/Y (AO221X1_LVT)                      0.15      4.01 r
+  ctmi_209546/Y (AO221X1_LVT)                      0.11      4.12 r
+  ctmi_209545/Y (AO221X1_LVT)                      0.14      4.25 r
+  ctmi_19634/Y (OR3X1_LVT)                         0.12      4.37 r
+  ctmi_19633/Y (AO221X2_LVT)                       0.13      4.50 r
+  ctmi_209533/Y (OR4X2_HVT)                        1.65      6.16 r
+  ctmi_209532/Y (OA222X1_LVT)                      0.18      6.34 r
+  ctmi_209531/Y (AO222X1_LVT)                      0.23      6.57 r
+  HFSBUF_84_20538/Y (NBUFFX4_HVT)                  0.23      6.80 r
+  ctmi_216794/Y (AO22X1_LVT)                       0.12      6.92 r
+  ctmi_216793/Y (AO221X1_LVT)                      0.12      7.04 r
+  HFSBUF_2_20375/Y (NBUFFX4_HVT)                   0.22      7.26 r
+  MXIOP_166/Y (NBUFFX4_HVT)                        0.23      7.49 r
+  p1_target_out[1] (inout)                         0.00      7.49 r
+  data arrival time                                          7.49
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  clock uncertainty                               -0.50      9.50
+  output external delay                           -2.00      7.50
+  data required time                                         7.50
+  ------------------------------------------------------------------------
+  data required time                                         7.50
+  data arrival time                                         -7.49
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+1

@@ -1,0 +1,2472 @@
+Unloading SNPSLIC/base <aL>
+  Unloading dependent: FC/V-2023.12-SP3
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-1_Full64; Runtime version X-2025.06-1_Full64;  Jan  7 22:37 2026
+
+ VCS Coverage Metrics Release X-2025.06-1_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+*Verdi* Loading libsscore_vcs202506.so
+FSDB Dumper for VCS, Release Verdi_X-2025.06-1, Linux x86_64/64bit, 07/19/2025
+(C) 1996 - 2025 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'novas.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : End of traversing.
+*Verdi* : Begin traversing the scope (switch_test), layer (0).
+*Verdi* : End of traversing.
+---------------------------------------------------
+ STARTING TEST: NUM_PKTS=200 | SEED=1
+---------------------------------------------------
+[105] Starting Traffic Injection...
+[105] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x6e
+[105] vc0.agt.mon starting monitor on OUT0
+[105] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x2b
+[105] vc1.agt.mon starting monitor on OUT1
+[105] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xa8
+[105] vc2.agt.mon starting monitor on OUT2
+[105] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x82
+[105] vc3.agt.mon starting monitor on OUT3
+[125] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xd6
+[125] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x29
+[125] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x4f
+[125] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x73
+[145] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xaf
+[145] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0xae
+[145] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xd3
+[145] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x8a
+[155] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x2b
+[155] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x6e
+[155] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x2b
+[155] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x2b
+[165] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x2c
+[165] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x82
+[165] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x2
+[165] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x2b
+[165] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xe9
+[165] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x82
+[165] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xb0
+[165] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xa8
+[175] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xa8
+[175] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x82
+[185] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x3d
+[185] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xad
+[185] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x82
+[185] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x28
+[185] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x9f
+[195] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xd6
+[205] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x9
+[205] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x29
+[205] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x2
+[205] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xe
+[205] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x21
+[215] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x4f
+[215] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x4f
+[225] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xc9
+[225] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x73
+[225] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xa0
+[225] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x73
+[225] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xe7
+[225] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x73
+[225] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xf8
+[235] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xaf
+[235] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xaf
+[235] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xaf
+[235] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xaf
+[245] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xe8
+[245] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0xae
+[245] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xf7
+[245] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x25
+[245] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x63
+[245] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0xae
+[255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xd3
+[255] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xd3
+[265] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x6e
+[265] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xef
+[265] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x4a
+[265] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x8a
+[265] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x89
+[275] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x2c
+[285] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0xb5
+[285] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x2
+[285] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x63
+[285] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xa5
+[285] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x2
+[285] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xbc
+[295] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xe9
+[295] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xe9
+[305] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xab
+[305] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xd3
+[305] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xb0
+[305] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x32
+[305] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x24
+[315] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x3d
+[315] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x3d
+[325] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x9b
+[325] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xed
+[325] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x32
+[325] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x4e
+[325] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xad
+[335] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x28
+[335] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x28
+[345] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x77
+[345] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xaf
+[345] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x9f
+[345] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x9b
+[345] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xa2
+[355] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x9
+[365] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xfe
+[365] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x3
+[365] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xef
+[365] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x8f
+[365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x2
+[375] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xe
+[375] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xe
+[385] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x60
+[385] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x21
+[385] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xe5
+[385] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x21
+[385] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xf5
+[385] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x21
+[385] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x13
+[395] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xc9
+[395] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xc9
+[395] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xc9
+[405] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xeb
+[405] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xa0
+[405] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xa8
+[405] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x44
+[405] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0x2d
+[415] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xe7
+[425] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x6b
+[425] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xd4
+[425] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xf8
+[425] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x33
+[425] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xbf
+[435] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xe8
+[435] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xe8
+[435] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xe8
+[435] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xe8
+[445] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x56
+[445] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xa5
+[445] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x41
+[445] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x2d
+[445] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xf7
+[455] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x25
+[455] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x25
+[465] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xb0
+[465] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x63
+[465] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x5a
+[465] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x63
+[465] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x8c
+[465] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x63
+[465] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x8a
+[465] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x63
+[475] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x6e
+[475] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x6e
+[475] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x6e
+[475] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x6e
+[485] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0xbe
+[485] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0xc1
+[485] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xf2
+[485] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xef
+[485] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0x67
+[495] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x4a
+[495] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x4a
+[495] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x4a
+[505] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x67
+[505] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x89
+[505] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x89
+[505] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x89
+[505] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xaa
+[505] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x26
+[515] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0xb5
+[525] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x46
+[525] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xf0
+[525] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x3f
+[525] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x63
+[525] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xd
+[525] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x63
+[535] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xa5
+[535] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xa5
+[535] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xa5
+[535] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xa5
+[545] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x90
+[545] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xbc
+[545] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0xf6
+[545] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xbc
+[545] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xdb
+[545] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xbc
+[545] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x6d
+[555] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xab
+[565] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x12
+[565] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x43
+[565] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x6b
+[565] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xd3
+[565] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x76
+[575] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x32
+[575] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x32
+[575] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x32
+[575] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x32
+[585] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xcf
+[585] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x24
+[585] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xfc
+[585] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xd0
+[585] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x24
+[585] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x1a
+[595] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x9b
+[605] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x6e
+[605] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xed
+[605] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x8d
+[605] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x64
+[605] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xed
+[605] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x46
+[605] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xed
+[615] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x32
+[625] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x61
+[625] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x4e
+[625] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x17
+[625] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xbf
+[625] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x2e
+[635] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x77
+[635] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x77
+[645] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xb9
+[645] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xf4
+[645] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xe6
+[645] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xaf
+[645] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xe7
+[655] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x9b
+[665] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x64
+[665] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x3b
+[665] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xa2
+[665] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x9f
+[665] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xbc
+[675] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xfe
+[675] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xfe
+[675] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xfe
+[675] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xfe
+[685] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x89
+[685] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x3
+[685] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x9c
+[685] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x3
+[685] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xa2
+[685] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x3
+[685] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xc3
+[685] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x3
+[695] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xef
+[705] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x2f
+[705] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x8f
+[705] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0xe8
+[705] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x8f
+[705] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x6
+[705] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x8f
+[705] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xa8
+[715] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x60
+[715] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x60
+[715] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x60
+[725] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xb8
+[725] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xe5
+[725] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x94
+[725] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x3a
+[725] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xe5
+[725] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x48
+[725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xe5
+[735] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xf5
+[735] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xf5
+[745] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x79
+[745] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x13
+[745] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x1e
+[745] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x13
+[745] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x9f
+[745] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x13
+[745] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0x8
+[755] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xeb
+[765] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xfd
+[765] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xa8
+[765] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xe6
+[765] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x8a
+[765] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xa4
+[775] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x44
+[785] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0xcb
+[785] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x21
+[785] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0x2d
+[785] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xfb
+[785] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0x2d
+[785] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0x63
+[795] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x6b
+[795] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x6b
+[805] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x55
+[805] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x37
+[805] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x90
+[805] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xd4
+[805] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x53
+[815] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x33
+[815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x33
+[815] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x33
+[815] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x33
+[825] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x4b
+[825] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0xb1
+[825] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xbf
+[825] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0xc9
+[825] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xbf
+[825] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xbd
+[835] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x56
+[845] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x0
+[845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xa5
+[845] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x11
+[845] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xa7
+[845] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x4c
+[855] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x41
+[855] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x41
+[865] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xbc
+[865] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x2d
+[865] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x40
+[865] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x2d
+[865] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x7c
+[865] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x2d
+[865] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xcd
+[875] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xb0
+[875] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xb0
+[875] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xb0
+[875] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xb0
+[885] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x5e
+[885] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x5a
+[885] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x81
+[885] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x5c
+[885] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xa6
+[885] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x5a
+[895] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x8c
+[905] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xea
+[905] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x8a
+[905] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xf8
+[905] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x8a
+[905] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x60
+[905] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x8a
+[905] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x27
+[915] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0xbe
+[925] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x2a
+[925] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0xc1
+[925] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x34
+[925] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x71
+[925] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0xc1
+[925] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x40
+[935] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xf2
+[935] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xf2
+[935] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xf2
+[945] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x82
+[945] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x3a
+[945] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0x67
+[945] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x98
+[945] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0x67
+[945] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x68
+[955] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x67
+[955] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x67
+[965] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x93
+[965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x89
+[965] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xfd
+[965] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xa0
+[965] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xd8
+[965] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x89
+[975] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xaa
+[975] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xaa
+[985] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x74
+[985] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x3
+[985] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x9b
+[985] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x26
+[985] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xfd
+[995] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x46
+[1005] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xa9
+[1005] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x37
+[1005] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x3b
+[1005] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xf0
+[1005] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xac
+[1015] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x3f
+[1015] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x3f
+[1015] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x3f
+[1025] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xcd
+[1025] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xc2
+[1025] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xd
+[1025] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x3
+[1025] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xd
+[1025] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x9d
+[1035] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x90
+[1045] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x18
+[1045] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0xf6
+[1045] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x43
+[1045] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x49
+[1045] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0xf6
+[1045] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xef
+[1055] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xdb
+[1055] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xdb
+[1055] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xdb
+[1065] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x40
+[1065] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x6d
+[1065] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x1a
+[1065] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x5d
+[1065] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x6d
+[1065] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xc6
+[1075] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x12
+[1085] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xcd
+[1085] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x75
+[1085] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xd4
+[1085] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xb4
+[1085] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x43
+[1095] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x6b
+[1095] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x6b
+[1095] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x6b
+[1105] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x54
+[1105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x76
+[1105] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xd1
+[1105] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xec
+[1105] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x76
+[1105] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x63
+[1115] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xcf
+[1115] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xcf
+[1125] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0xa5
+[1125] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x29
+[1125] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x6d
+[1125] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x5
+[1125] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xfc
+[1135] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xd0
+[1135] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xd0
+[1145] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xf
+[1145] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x57
+[1145] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x1a
+[1145] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xcb
+[1145] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xb6
+[1155] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x6e
+[1155] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x6e
+[1165] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x1b
+[1165] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x8d
+[1165] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x2c
+[1165] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x9c
+[1165] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xe1
+[1175] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x64
+[1175] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x64
+[1185] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x30
+[1185] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x46
+[1185] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x99
+[1185] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x46
+[1185] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0xf7
+[1185] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x46
+[1185] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x15
+[1195] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x61
+[1195] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x61
+[1205] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x87
+[1205] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x17
+[1205] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x67
+[1205] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x38
+[1205] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x17
+[1205] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xb2
+[1215] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xbf
+[1215] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xbf
+[1225] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xb0
+[1225] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x2e
+[1225] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x3e
+[1225] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x2e
+[1225] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x41
+[1225] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xc3
+[1235] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xb9
+[1235] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xb9
+[1235] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xb9
+[1245] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x1f
+[1245] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0xb0
+[1245] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xab
+[1245] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xf4
+[1245] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x94
+[1245] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xf4
+[1255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xe6
+[1265] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0xb7
+[1265] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xe7
+[1265] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0xb3
+[1265] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xe7
+[1265] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xf
+[1265] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xe7
+[1265] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x16
+[1275] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x64
+[1275] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x64
+[1285] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x1e
+[1285] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x3e
+[1285] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x64
+[1285] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xe2
+[1285] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x3b
+[1295] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x9f
+[1305] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xf8
+[1305] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xbc
+[1305] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xca
+[1305] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xbc
+[1305] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x4
+[1305] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xbc
+[1305] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xb9
+[1305] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xbc
+[1315] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x89
+[1325] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xe0
+[1325] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x9c
+[1325] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xb3
+[1325] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xdf
+[1325] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x59
+[1325] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x9c
+[1335] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xa2
+[1335] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xa2
+[1345] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x4e
+[1345] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xc3
+[1345] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x4e
+[1345] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xc3
+[1345] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xfd
+[1355] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x2f
+[1355] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x2f
+[1355] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x2f
+[1365] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xec
+[1365] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0xe8
+[1365] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x68
+[1365] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0xe8
+[1365] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x4e
+[1365] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0xe8
+[1365] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x28
+[1365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0xe8
+[1375] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x6
+[1375] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x6
+[1375] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x6
+[1375] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x6
+[1385] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xb7
+[1385] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xa8
+[1385] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x58
+[1385] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xa8
+[1385] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x88
+[1385] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xa8
+[1385] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xc2
+[1385] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xa8
+[1395] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xb8
+[1395] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xb8
+[1395] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xb8
+[1405] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x1b
+[1405] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x94
+[1405] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0xc1
+[1405] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x6c
+[1405] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xd6
+[1405] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x94
+[1415] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x3a
+[1425] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x85
+[1425] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x48
+[1425] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x27
+[1425] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x48
+[1425] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x50
+[1425] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x48
+[1425] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x94
+[1435] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x79
+[1445] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x83
+[1445] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x1e
+[1445] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x34
+[1445] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xa7
+[1445] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x36
+[1445] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x1e
+[1455] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x9f
+[1455] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x9f
+[1455] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x9f
+[1455] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x9f
+[1465] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xdf
+[1465] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x86
+[1465] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0x8
+[1465] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x1
+[1465] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0x8
+[1465] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x15
+[1475] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xfd
+[1475] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xfd
+[1485] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xf
+[1485] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x1
+[1485] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xaa
+[1485] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xe6
+[1485] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xa0
+[1495] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x8a
+[1495] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x8a
+[1495] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x8a
+[1505] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x21
+[1505] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xa4
+[1505] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0xde
+[1505] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x50
+[1505] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xa4
+[1505] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x26
+[1515] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0xcb
+[1515] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0xcb
+[1525] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x15
+[1525] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xc1
+[1525] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xec
+[1525] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x21
+[1525] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xd9
+[1525] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x21
+[1535] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xfb
+[1535] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xfb
+[1535] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xfb
+[1545] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x65
+[1545] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0xb4
+[1545] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0x63
+[1545] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x52
+[1545] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0x63
+[1545] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xda
+[1555] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x55
+[1565] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x47
+[1565] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x37
+[1565] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x4e
+[1565] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x9b
+[1565] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xb1
+[1575] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x90
+[1575] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x90
+[1585] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x77
+[1585] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x87
+[1585] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x53
+[1585] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0xfe
+[1585] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x5c
+[1595] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x4b
+[1595] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x4b
+[1605] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x15
+[1605] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0xb1
+[1605] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x41
+[1605] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xf2
+[1605] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0xb1
+[1605] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x44
+[1615] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0xc9
+[1625] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x61
+[1625] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xbd
+[1625] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xc7
+[1625] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xbd
+[1625] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xe9
+[1625] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x19
+[1635] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x0
+[1645] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0xb6
+[1645] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xe4
+[1645] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xf4
+[1645] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x11
+[1645] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x8a
+[1655] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xa7
+[1665] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x27
+[1665] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x4c
+[1665] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x46
+[1665] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x4c
+[1665] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x6
+[1665] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x82
+[1675] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xbc
+[1675] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xbc
+[1675] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xbc
+[1675] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xbc
+[1685] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x53
+[1685] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x24
+[1685] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x15
+[1685] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xac
+[1685] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x40
+[1695] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x7c
+[1695] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x7c
+[1705] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x5d
+[1705] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x16
+[1705] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xbf
+[1705] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xcd
+[1705] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x8f
+[1715] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x5e
+[1715] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x5e
+[1725] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x24
+[1725] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x81
+[1725] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x3a
+[1725] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x75
+[1725] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xa7
+[1725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x81
+[1735] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x5c
+[1745] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x66
+[1745] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xa6
+[1745] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x66
+[1745] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xa4
+[1745] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xa6
+[1745] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xc1
+[1755] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xea
+[1755] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xea
+[1755] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xea
+[1755] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xea
+[1765] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x2a
+[1765] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xf8
+[1765] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x67
+[1765] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xc5
+[1765] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xf8
+[1765] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xf8
+[1765] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xf8
+[1775] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x60
+[1785] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x9b
+[1785] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x27
+[1785] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xdc
+[1785] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xd9
+[1785] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x94
+[1795] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x2a
+[1805] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x2f
+[1805] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x34
+[1805] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x2
+[1805] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xd5
+[1805] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x34
+[1805] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x3b
+[1815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x71
+[1825] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xe4
+[1825] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x40
+[1825] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xb3
+[1825] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x40
+[1825] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x94
+[1825] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x40
+[1825] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xe
+[1825] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x40
+[1835] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x82
+[1835] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x82
+[1845] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xe
+[1845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x3a
+[1845] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xb2
+[1845] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x3e
+[1845] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x9c
+[1855] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x98
+[1855] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x98
+[1865] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xd4
+[1865] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x68
+[1865] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xfc
+[1865] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x91
+[1865] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xb6
+[1875] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x93
+[1875] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x93
+[1885] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x7c
+[1885] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x4a
+[1885] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x82
+[1885] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xfc
+[1885] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xfd
+[1895] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xa0
+[1895] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xa0
+[1905] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xd6
+[1905] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xd8
+[1905] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x1d
+[1905] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x48
+[1905] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xd8
+[1905] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xcf
+[1915] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x74
+[1925] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xfe
+[1925] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xe1
+[1925] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x2a
+[1925] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xa1
+[1925] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x3
+[1935] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x9b
+[1935] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x9b
+[1945] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x11
+[1945] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x86
+[1945] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xfd
+[1945] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x63
+[1945] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x76
+[1955] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xa9
+[1955] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xa9
+[1965] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xee
+[1965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x37
+[1965] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0xdb
+[1965] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xa6
+[1965] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x37
+[1965] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xf8
+[1965] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x37
+[1975] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x3b
+[1975] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x3b
+[1985] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x60
+[1985] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xac
+[1985] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x56
+[1985] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x8f
+[1985] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xac
+[1985] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0x81
+[1995] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xcd
+[1995] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xcd
+[2005] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xe0
+[2005] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x22
+[2005] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x84
+[2005] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xc2
+[2005] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0x47
+[2015] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x3
+[2015] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x3
+[2025] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0xed
+[2025] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x9d
+[2025] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x61
+[2025] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x9d
+[2025] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x13
+[2025] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x61
+[2035] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x18
+[2045] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xd2
+[2045] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x8a
+[2045] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x1
+[2045] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x43
+[2045] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x69
+[2055] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x49
+[2055] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x49
+[2065] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x11
+[2065] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xef
+[2065] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xba
+[2065] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xef
+[2065] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xa6
+[2065] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xef
+[2065] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xdd
+[2075] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x40
+[2085] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x29
+[2085] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x1a
+[2085] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x48
+[2085] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x8c
+[2085] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x1a
+[2085] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x5e
+[2085] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x1a
+[2095] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x5d
+[2105] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xd1
+[2105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xc6
+[2105] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x57
+[2105] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xc6
+[2105] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xc6
+[2105] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x89
+[2115] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xcd
+[2115] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xcd
+[2115] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xcd
+[2125] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x71
+[2125] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x75
+[2125] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x83
+[2125] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x95
+[2125] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x90
+[2125] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x75
+[2135] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xd4
+[2135] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xd4
+[2135] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xd4
+[2135] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xd4
+[2145] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x29
+[2145] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x31
+[2145] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x8b
+[2145] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xb4
+[2145] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x6f
+[2155] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x54
+[2155] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x54
+[2165] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x32
+[2165] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x82
+[2165] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x8c
+[2165] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xb8
+[2165] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xd1
+[2175] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xec
+[2185] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xd6
+[2185] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xe
+[2185] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x55
+[2185] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x63
+[2185] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x6a
+[2195] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0xa5
+[2205] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x81
+[2205] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x29
+[2205] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x99
+[2205] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x29
+[2205] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x13
+[2205] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x29
+[2205] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xcf
+[2205] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x29
+[2215] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x6d
+[2215] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x6d
+[2225] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x2d
+[2225] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x5
+[2225] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xaf
+[2225] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x2
+[2225] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x5
+[2225] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x4a
+[2235] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xf
+[2245] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x9b
+[2245] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x57
+[2245] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x93
+[2245] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x42
+[2245] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x57
+[2245] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x9b
+[2245] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x57
+[2255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xcb
+[2255] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xcb
+[2255] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xcb
+[2265] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x8d
+[2265] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xb6
+[2265] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x4
+[2265] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x26
+[2265] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xaa
+[2275] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x1b
+[2275] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x1b
+[2275] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x1b
+[2285] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x79
+[2285] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x2c
+[2285] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x34
+[2285] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x2c
+[2285] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xfb
+[2285] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x2c
+[2285] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x44
+[2285] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x2c
+[2295] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x9c
+[2295] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x9c
+[2295] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x9c
+[2305] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x2a
+[2305] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xe1
+[2305] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xa6
+[2305] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x90
+[2305] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x40
+[2315] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x30
+[2325] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x9e
+[2325] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x99
+[2325] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x2e
+[2325] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x15
+[2325] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x99
+[2325] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xf
+[2335] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0xf7
+[2345] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x64
+[2345] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x15
+[2345] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x86
+[2345] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xc3
+[2345] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x16
+[2355] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x87
+[2365] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xaa
+[2365] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x67
+[2365] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x67
+[2365] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xb5
+[2365] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xd0
+[2365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x67
+[2375] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x38
+[2385] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x3a
+[2385] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xb2
+[2385] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x27
+[2385] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xfd
+[2385] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xb2
+[2395] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xb0
+[2395] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xb0
+[2395] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xb0
+[2405] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x9e
+[2405] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xad
+[2405] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x2f
+[2405] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xc4
+[2405] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x3e
+[2415] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x41
+[2415] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x41
+[2425] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0xd6
+[2425] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xc3
+[2425] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x23
+[2425] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x22
+[2425] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xc3
+[2425] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x73
+[2435] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x1f
+[2445] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x73
+[2445] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0xb0
+[2445] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0xd9
+[2445] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x5c
+[2445] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0xb0
+[2445] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x47
+[2455] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xab
+[2455] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xab
+[2465] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x28
+[2465] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x94
+[2465] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x5c
+[2465] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x94
+[2465] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x17
+[2465] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xa2
+[2475] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0xb7
+[2475] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0xb7
+[2485] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x4e
+[2485] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0xb3
+[2485] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x72
+[2485] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0xb3
+[2485] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x76
+[2485] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0xb3
+[2485] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xb0
+[2485] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0xb3
+[2495] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xf
+[2495] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xf
+[2505] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x1b
+[2505] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x16
+[2505] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0xd
+[2505] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x9f
+[2505] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x16
+[2505] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xda
+[2515] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x1e
+[2525] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x7c
+[2525] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x8e
+[2525] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xbc
+[2525] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x3e
+[2525] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x47
+[2535] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x64
+[2535] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x64
+[2545] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x1c
+[2545] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xe2
+[2545] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xa5
+[2545] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xe2
+[2545] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xa2
+[2545] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xe2
+[2545] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x57
+[2545] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xe2
+[2555] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xf8
+[2565] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x79
+[2565] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xca
+[2565] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x77
+[2565] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xc7
+[2565] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xca
+[2565] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xcf
+[2565] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xca
+[2575] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x4
+[2575] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x4
+[2575] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x4
+[2585] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x89
+[2585] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x86
+[2585] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xb9
+[2585] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x5f
+[2585] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x1e
+[2595] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xe0
+[2595] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xe0
+[2605] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x59
+[2605] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xb3
+[2605] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xa4
+[2605] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x5d
+[2605] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xb2
+[2615] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xdf
+[2615] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xdf
+[2625] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x2b
+[2625] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x59
+[2625] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x89
+[2625] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x4a
+[2625] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xed
+[2635] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x4e
+[2635] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x4e
+[2645] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x24
+[2645] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x6b
+[2645] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x1a
+[2645] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xc3
+[2645] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x86
+[2645] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xc3
+[2655] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x4e
+[2655] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x4e
+[2655] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x4e
+[2655] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x4e
+[2665] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x31
+[2665] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xfd
+[2665] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0xa1
+[2665] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x6
+[2665] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xe3
+[2675] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xec
+[2675] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xec
+[2675] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xec
+[2685] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x91
+[2685] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x76
+[2685] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xaf
+[2685] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x68
+[2685] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x24
+[2685] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x68
+[2695] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x4e
+[2705] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x8a
+[2705] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x28
+[2705] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xc0
+[2705] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x5d
+[2705] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x1e
+[2715] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xb7
+[2715] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xb7
+[2725] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x11
+[2725] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x58
+[2725] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x60
+[2725] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x58
+[2725] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x8e
+[2725] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x58
+[2725] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x6a
+[2725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x58
+[2735] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x88
+[2735] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x88
+[2745] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xc2
+[2745] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xc2
+[2745] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x1f
+[2745] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xc2
+[2745] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x25
+[2745] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xc2
+[2745] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x7b
+[2745] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xc2
+[2755] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x1b
+[2755] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x1b
+[2765] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x87
+[2765] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0xc1
+[2765] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x52
+[2765] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x87
+[2765] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xeb
+[2765] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0xc1
+[2775] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x6c
+[2775] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x6c
+[2775] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x6c
+[2775] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x6c
+[2785] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xe
+[2785] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xd6
+[2785] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xc8
+[2785] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xd6
+[2785] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0xb7
+[2785] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xd6
+[2785] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x91
+[2795] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x85
+[2795] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x85
+[2795] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x85
+[2805] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x6f
+[2805] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x27
+[2805] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x62
+[2805] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xe5
+[2805] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x27
+[2805] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xfe
+[2805] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x27
+[2815] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x50
+[2815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x50
+[2815] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x50
+[2815] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x50
+[2825] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xcd
+[2825] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x94
+[2825] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x20
+[2825] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x94
+[2825] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x3f
+[2825] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x94
+[2825] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x4a
+[2835] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x83
+[2845] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x70
+[2845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x34
+[2845] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0xab
+[2845] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x34
+[2845] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x23
+[2845] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x34
+[2845] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x9d
+[2845] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x34
+[2855] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xa7
+[2855] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xa7
+[2865] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xe0
+[2865] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x36
+[2865] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x5
+[2865] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x2a
+[2865] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x43
+[2875] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xdf
+[2885] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xc2
+[2885] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x86
+[2885] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x39
+[2885] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x12
+[2885] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x46
+[2885] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x86
+[2895] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x1
+[2895] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x1
+[2905] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0xfe
+[2905] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x56
+[2905] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x15
+[2905] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x7b
+[2905] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x8e
+[2915] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xf
+[2925] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x54
+[2925] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x1
+[2925] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0xe2
+[2925] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xe8
+[2925] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x60
+[2925] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x1
+[2935] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xaa
+[2935] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xaa
+[2935] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xaa
+[2935] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xaa
+[2945] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xfe
+[2945] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xa0
+[2945] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x54
+[2945] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xa0
+[2945] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x58
+[2945] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xaa
+[2955] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x21
+[2955] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x21
+[2965] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x9f
+[2965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0xde
+[2965] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x6c
+[2965] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xf1
+[2965] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0xde
+[2965] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x3f
+[2975] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x50
+[2975] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x50
+[2975] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x50
+[2975] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x50
+[2985] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x91
+[2985] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x1f
+[2985] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x26
+[2985] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xda
+[2985] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xf0
+[2995] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x15
+[2995] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x15
+[3005] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0xaf
+[3005] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xc1
+[3005] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x2a
+[3005] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x23
+[3005] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xc1
+[3005] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xd8
+[3005] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xc1
+[3015] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xec
+[3015] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xec
+[3025] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x89
+[3025] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xd9
+[3025] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x6f
+[3025] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x55
+[3025] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x7b
+[3035] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x65
+[3045] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0xf7
+[3045] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0xb4
+[3045] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x87
+[3045] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xb6
+[3045] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xe9
+[3045] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0xb4
+[3055] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x52
+[3065] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0xb5
+[3065] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x8e
+[3065] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xda
+[3065] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x68
+[3065] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x37
+[3075] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x47
+[3085] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x3e
+[3085] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x4
+[3085] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xfe
+[3085] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x4e
+[3085] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xc8
+[3085] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x4e
+[3095] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x9b
+[3105] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x91
+[3105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xb1
+[3105] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x9f
+[3105] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xb1
+[3105] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xab
+[3105] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xb1
+[3105] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xeb
+[3115] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x77
+[3115] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x77
+[3125] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0xf0
+[3125] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x37
+[3125] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xaf
+[3125] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x87
+[3125] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x8b
+[3135] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0xfe
+[3145] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x51
+[3145] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x5c
+[3145] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x76
+[3145] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x5c
+[3145] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0xda
+[3145] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x5c
+[3145] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x99
+[3145] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x5c
+[3155] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x15
+[3155] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x15
+[3155] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x15
+[3165] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x6d
+[3165] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x41
+[3165] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x9
+[3165] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x6a
+[3165] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x41
+[3165] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x41
+[3165] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x41
+[3175] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xf2
+[3175] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xf2
+[3175] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xf2
+[3175] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xf2
+[3185] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xde
+[3185] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x6d
+[3185] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x44
+[3185] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xaa
+[3185] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xd8
+[3195] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x61
+[3205] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x85
+[3205] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xc7
+[3205] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x75
+[3205] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x77
+[3205] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xc7
+[3205] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xd0
+[3205] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xc7
+[3215] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xe9
+[3215] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xe9
+[3225] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x47
+[3225] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x5
+[3225] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x19
+[3225] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x2e
+[3225] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xdb
+[3235] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0xb6
+[3235] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0xb6
+[3245] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x7e
+[3245] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x15
+[3245] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xd
+[3245] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xe4
+[3245] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xd2
+[3245] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xe4
+[3255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xf4
+[3255] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xf4
+[3255] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xf4
+[3255] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xf4
+[3265] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x89
+[3265] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x8a
+[3265] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0xbc
+[3265] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x8a
+[3265] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x91
+[3265] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x8a
+[3265] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xd6
+[3265] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x8a
+[3275] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x27
+[3275] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x27
+[3275] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x27
+[3285] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0xba
+[3285] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x16
+[3285] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xb3
+[3285] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x4c
+[3285] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x46
+[3295] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x6
+[3305] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x7f
+[3305] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xca
+[3305] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x1e
+[3305] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x82
+[3305] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xfb
+[3315] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x53
+[3325] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xf
+[3325] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x3b
+[3325] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0xaf
+[3325] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x19
+[3325] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x24
+[3335] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x15
+[3345] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x8e
+[3345] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xac
+[3345] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x40
+[3345] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x54
+[3345] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xac
+[3345] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0x4d
+[3355] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x5d
+[3355] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x5d
+[3365] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x28
+[3365] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x16
+[3365] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x21
+[3365] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x8b
+[3365] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xf3
+[3365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x16
+[3375] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xbf
+[3385] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0xdd
+[3385] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0xaa
+[3385] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xcb
+[3385] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x8f
+[3385] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xcb
+[3395] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x24
+[3405] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0xcc
+[3405] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x8e
+[3405] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xcc
+[3405] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x3a
+[3405] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x2f
+[3415] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x75
+[3415] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x75
+[3415] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x75
+[3415] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x75
+[3425] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x21
+[3425] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xa0
+[3425] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xa7
+[3425] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x49
+[3425] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x70
+[3435] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x66
+[3435] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x66
+[3435] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x66
+[3445] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x9b
+[3445] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x8c
+[3445] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x76
+[3445] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0xf5
+[3445] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x66
+[3455] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xa4
+[3455] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xa4
+[3465] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x6f
+[3465] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xc1
+[3465] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x11
+[3465] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xc1
+[3465] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0xa2
+[3465] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x5f
+[3475] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x2a
+[3475] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x2a
+[3485] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xf6
+[3485] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x67
+[3485] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x48
+[3485] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x76
+[3485] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x8a
+[3485] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x67
+[3495] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xc5
+[3495] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xc5
+[3505] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x98
+[3505] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xf8
+[3505] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xae
+[3505] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xf8
+[3505] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x78
+[3505] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xf8
+[3505] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x53
+[3505] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xf8
+[3515] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x9b
+[3525] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0xfc
+[3525] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xa4
+[3525] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xb4
+[3525] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xdc
+[3525] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x7b
+[3525] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xdc
+[3535] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xd9
+[3545] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x65
+[3545] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x94
+[3545] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x3d
+[3545] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xea
+[3545] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x7
+[3555] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x2f
+[3555] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x2f
+[3555] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x2f
+[3555] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x2f
+[3565] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x46
+[3565] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x2
+[3565] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x61
+[3565] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x28
+[3565] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x44
+[3575] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xd5
+[3575] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xd5
+[3585] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0xa0
+[3585] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x3b
+[3585] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xd0
+[3585] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x3b
+[3585] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0xd4
+[3585] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x3b
+[3585] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0x7f
+[3585] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x3b
+[3595] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xe4
+[3605] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x8
+[3605] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x42
+[3605] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x73
+[3605] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0x9f
+[3605] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xb3
+[3615] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x94
+[3615] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x94
+[3615] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x94
+[3625] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x2d
+[3625] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0x88
+[3625] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xe
+[3625] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xb
+[3625] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x66
+[3635] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xe
+[3635] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xe
+[3635] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xe
+[3635] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xe
+[3645] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x6a
+[3645] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xb2
+[3645] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x92
+[3645] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x98
+[3645] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xb2
+[3645] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xa
+[3645] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xb2
+[3655] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x3e
+[3655] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x3e
+[3665] vc0.agt.drv driving packet on port 0: src=0001 tgt=0100 data=0x98
+[3665] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x9c
+[3665] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x5c
+[3665] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0x3d
+[3665] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xac
+[3675] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xd4
+[3685] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x83
+[3685] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0x52
+[3685] vc2.agt.drv driving packet on port 2: src=0100 tgt=0001 data=0x66
+[3685] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xfc
+[3685] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x74
+[3685] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xfc
+[3695] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x91
+[3695] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x91
+[3705] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x11
+[3705] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xd0
+[3705] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xb6
+[3705] vc2.agt.drv driving packet on port 2: src=0100 tgt=1010 data=0x9f
+[3705] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x28
+[3715] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x7c
+[3715] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x7c
+[3725] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x25
+[3725] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x4a
+[3725] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xab
+[3725] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x7f
+[3725] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0x6f
+[3725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x4a
+[3735] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x82
+[3735] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x82
+[3745] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x1c
+[3745] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x46
+[3745] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xfc
+[3745] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xdb
+[3745] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xfc
+[3745] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xb9
+[3755] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xd6
+[3755] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xd6
+[3765] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x2c
+[3765] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x1d
+[3765] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xe3
+[3765] vc2.agt.drv driving packet on port 2: src=0100 tgt=0011 data=0x11
+[3765] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x1d
+[3765] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xbc
+[3765] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x1d
+[3775] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x48
+[3785] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x50
+[3785] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xcf
+[3785] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xd0
+[3785] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xcf
+[3785] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x51
+[3785] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xcf
+[3785] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xde
+[3795] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xfe
+[3795] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xfe
+[3795] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xfe
+[3805] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x6b
+[3805] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xfe
+[3805] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x74
+[3805] vc3.agt.drv driving packet on port 3: src=1000 tgt=0001 data=0xcb
+[3805] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xe1
+[3815] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x2a
+[3815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x2a
+[3815] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x2a
+[3815] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x2a
+[3825] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xcd
+[3825] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0x60
+[3825] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xa1
+[3825] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0xb6
+[3825] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xa1
+[3825] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0x8a
+[3835] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x11
+[3835] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x11
+[3835] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x11
+[3835] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x11
+[3845] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0x91
+[3845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x86
+[3845] vc1.agt.drv driving packet on port 1: src=0010 tgt=1111 data=0x33
+[3845] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xa2
+[3845] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x4b
+[3855] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x63
+[3865] vc0.agt.drv driving packet on port 0: src=0001 tgt=0110 data=0xa7
+[3865] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x76
+[3865] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xd
+[3865] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x79
+[3865] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x76
+[3865] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x3e
+[3875] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xee
+[3875] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xee
+[3885] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0x40
+[3885] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0xdb
+[3885] vc1.agt.drv driving packet on port 1: src=0010 tgt=1101 data=0xcc
+[3885] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0xdb
+[3885] vc2.agt.drv driving packet on port 2: src=0100 tgt=1011 data=0xd5
+[3885] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0xdb
+[3885] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x70
+[3885] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0xdb
+[3895] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xa6
+[3895] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xa6
+[3895] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xa6
+[3895] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xa6
+[3905] vc0.agt.drv driving packet on port 0: src=0001 tgt=0010 data=0x72
+[3905] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0xb7
+[3905] vc2.agt.drv driving packet on port 2: src=0100 tgt=1000 data=0x92
+[3905] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xf8
+[3905] vc3.agt.drv driving packet on port 3: src=1000 tgt=0101 data=0xae
+[3915] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x60
+[3915] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x60
+[3925] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x85
+[3925] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x9d
+[3925] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xd8
+[3925] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0x65
+[3925] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x56
+[3935] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x8f
+[3935] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x8f
+[3945] vc0.agt.drv driving packet on port 0: src=0001 tgt=1000 data=0xe1
+[3945] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0xb0
+[3945] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0x81
+[3945] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0x46
+[3945] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0x81
+[3945] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xa4
+[3955] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xe0
+[3955] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xe0
+[3955] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xe0
+[3965] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0x77
+[3965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x22
+[3965] vc1.agt.drv driving packet on port 1: src=0010 tgt=1000 data=0xbb
+[3965] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x22
+[3965] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xa6
+[3965] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x22
+[3965] vc3.agt.drv driving packet on port 3: src=1000 tgt=0110 data=0xad
+[3965] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x22
+[3975] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x84
+[3975] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x84
+[3975] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x84
+[3975] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x84
+[3985] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xe7
+[3985] vc1.agt.drv driving packet on port 1: src=0010 tgt=0101 data=0xc2
+[3985] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0x47
+[3985] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x5
+[3985] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0x47
+[3985] vc3.agt.drv driving packet on port 3: src=1000 tgt=0100 data=0xc0
+[3995] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0xed
+[4005] vc0.agt.drv driving packet on port 0: src=0001 tgt=1111 data=0x2c
+[4005] vc1.agt.drv driving packet on port 1: src=0010 tgt=1001 data=0x56
+[4005] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x89
+[4005] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x61
+[4005] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0xe1
+[4005] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x61
+[4015] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x13
+[4015] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x13
+[4015] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x13
+[4025] vc0.agt.drv driving packet on port 0: src=0001 tgt=1110 data=0xdd
+[4025] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x61
+[4025] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x18
+[4025] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x61
+[4025] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0xb2
+[4025] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x61
+[4025] vc3.agt.drv driving packet on port 3: src=1000 tgt=0010 data=0xf2
+[4025] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x61
+[4035] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xd2
+[4045] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0x3c
+[4045] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x8a
+[4045] vc1.agt.drv driving packet on port 1: src=0010 tgt=1100 data=0x42
+[4045] vc2.agt.drv driving packet on port 2: src=0100 tgt=1111 data=0xfd
+[4045] vc3.agt.drv driving packet on port 3: src=1000 tgt=1111 data=0x7e
+[4055] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x1
+[4055] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x1
+[4065] vc0.agt.drv driving packet on port 0: src=0001 tgt=1100 data=0x72
+[4065] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x69
+[4065] vc1.agt.drv driving packet on port 1: src=0010 tgt=0100 data=0x6
+[4065] vc2.agt.drv driving packet on port 2: src=0100 tgt=1001 data=0x50
+[4065] vc3.agt.drv driving packet on port 3: src=1000 tgt=0011 data=0x98
+[4075] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x11
+[4075] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x11
+[4085] vc0.agt.drv driving packet on port 0: src=0001 tgt=1010 data=0xcb
+[4085] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xba
+[4085] vc1.agt.drv driving packet on port 1: src=0010 tgt=0001 data=0x2a
+[4085] vc2.agt.drv driving packet on port 2: src=0100 tgt=0010 data=0x45
+[4085] vc3.agt.drv driving packet on port 3: src=1000 tgt=0111 data=0xfd
+[4095] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xa6
+[4105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xdd
+[4105] All VCs finished injecting. Draining...
+[4115] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x29
+[4115] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x29
+[4125] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x48
+[4135] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x8c
+[4145] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x5e
+[4155] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xd1
+[4155] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xd1
+[4155] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xd1
+[4155] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xd1
+[4165] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x57
+[4165] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x57
+[4175] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xc6
+[4175] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xc6
+[4185] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x89
+[4195] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x71
+[4195] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x71
+[4195] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x71
+[4195] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x71
+[4205] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x83
+[4205] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x83
+[4215] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x95
+[4215] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x95
+[4225] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x90
+[4225] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x90
+[4225] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x90
+[4235] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x29
+[4235] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x29
+[4235] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x29
+[4235] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x29
+[4245] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x31
+[4255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x8b
+[4255] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x8b
+[4265] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x6f
+[4275] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x32
+[4275] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x32
+[4285] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x82
+[4285] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x82
+[4285] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x82
+[4285] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x82
+[4295] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x8c
+[4305] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xb8
+[4305] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xb8
+[4315] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xd6
+[4315] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xd6
+[4325] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xe
+[4335] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x55
+[4335] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x55
+[4345] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x6a
+[4355] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x81
+[4365] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x99
+[4365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x99
+[4375] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x13
+[4375] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x13
+[4375] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x13
+[4375] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x13
+[4385] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xcf
+[4395] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x2d
+[4405] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xaf
+[4415] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x2
+[4415] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x2
+[4425] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x4a
+[4425] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x4a
+[4435] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x9b
+[4435] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x9b
+[4445] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x93
+[4455] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x42
+[4455] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x42
+[4465] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x9b
+[4475] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x8d
+[4475] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x8d
+[4475] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x8d
+[4475] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x8d
+[4485] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x4
+[4495] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x26
+[4505] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xaa
+[4505] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xaa
+[4515] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x79
+[4515] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x79
+[4525] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x34
+[4535] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xfb
+[4535] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xfb
+[4545] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x44
+[4545] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x44
+[4555] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x2a
+[4555] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x2a
+[4555] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x2a
+[4555] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x2a
+[4565] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xa6
+[4575] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x90
+[4575] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x90
+[4575] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x90
+[4575] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x90
+[4585] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x40
+[4585] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x40
+[4585] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x40
+[4585] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x40
+[4595] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x9e
+[4605] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x2e
+[4615] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x15
+[4625] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xf
+[4635] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x64
+[4645] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x86
+[4645] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x86
+[4645] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x86
+[4655] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xc3
+[4655] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xc3
+[4655] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xc3
+[4665] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x16
+[4675] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xaa
+[4675] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xaa
+[4675] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xaa
+[4685] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x67
+[4685] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x67
+[4685] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x67
+[4685] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x67
+[4695] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xb5
+[4705] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xd0
+[4715] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x3a
+[4725] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x27
+[4725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x27
+[4735] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xfd
+[4745] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xb2
+[4755] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x9e
+[4755] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x9e
+[4755] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x9e
+[4765] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xad
+[4775] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x2f
+[4775] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x2f
+[4785] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xc4
+[4795] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0xd6
+[4795] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0xd6
+[4805] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x23
+[4805] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x23
+[4815] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x22
+[4815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x22
+[4815] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x22
+[4815] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x22
+[4825] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x73
+[4825] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x73
+[4835] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x73
+[4845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0xd9
+[4845] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0xd9
+[4845] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0xd9
+[4845] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0xd9
+[4855] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x5c
+[4855] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x5c
+[4865] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x47
+[4865] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x47
+[4865] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x47
+[4875] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x28
+[4885] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x5c
+[4885] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x5c
+[4885] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x5c
+[4895] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x17
+[4895] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x17
+[4895] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x17
+[4905] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xa2
+[4905] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xa2
+[4915] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x4e
+[4925] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x72
+[4925] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x72
+[4925] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x72
+[4935] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x76
+[4945] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xb0
+[4955] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x1b
+[4955] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x1b
+[4955] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x1b
+[4955] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x1b
+[4965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0xd
+[4965] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0xd
+[4975] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x9f
+[4975] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x9f
+[4985] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xda
+[4985] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xda
+[4985] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xda
+[4985] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xda
+[4995] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x7c
+[4995] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x7c
+[4995] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x7c
+[4995] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x7c
+[5005] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x8e
+[5015] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xbc
+[5015] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xbc
+[5015] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xbc
+[5025] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x47
+[5025] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x47
+[5035] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x1c
+[5035] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x1c
+[5045] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xa5
+[5055] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xa2
+[5065] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x57
+[5065] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x57
+[5075] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x79
+[5075] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x79
+[5085] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x77
+[5085] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x77
+[5085] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x77
+[5095] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xc7
+[5095] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xc7
+[5095] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xc7
+[5105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xcf
+[5105] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xcf
+[5115] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x89
+[5115] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x89
+[5115] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x89
+[5125] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x86
+[5125] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x86
+[5125] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x86
+[5135] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x5f
+[5135] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x5f
+[5135] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x5f
+[5135] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x5f
+[5145] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x1e
+[5155] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x59
+[5165] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xa4
+[5175] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x5d
+[5175] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x5d
+[5185] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xb2
+[5195] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x2b
+[5195] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x2b
+[5205] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x89
+[5215] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x4a
+[5215] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x4a
+[5225] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xed
+[5225] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xed
+[5235] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x24
+[5235] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x24
+[5245] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x6b
+[5255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x1a
+[5255] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x1a
+[5265] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x86
+[5265] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x86
+[5265] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x86
+[5265] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x86
+[5275] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x31
+[5275] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x31
+[5275] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x31
+[5285] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0xa1
+[5295] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x6
+[5295] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x6
+[5305] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xe3
+[5315] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x91
+[5315] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x91
+[5315] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x91
+[5315] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x91
+[5325] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x76
+[5335] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xaf
+[5335] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xaf
+[5345] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x24
+[5355] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x8a
+[5365] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xc0
+[5365] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xc0
+[5365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xc0
+[5375] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x5d
+[5385] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x1e
+[5385] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x1e
+[5385] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x1e
+[5385] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x1e
+[5395] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x11
+[5395] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x11
+[5395] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x11
+[5395] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x11
+[5405] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x60
+[5405] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x60
+[5415] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x8e
+[5415] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x8e
+[5415] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x8e
+[5425] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x6a
+[5425] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x6a
+[5435] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xc2
+[5445] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x1f
+[5445] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x1f
+[5455] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x25
+[5455] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x25
+[5455] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x25
+[5465] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x7b
+[5465] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x7b
+[5475] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x87
+[5475] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x87
+[5475] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x87
+[5485] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x52
+[5485] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x52
+[5485] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x52
+[5495] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x87
+[5495] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x87
+[5505] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xeb
+[5505] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xeb
+[5515] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xe
+[5525] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xc8
+[5525] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xc8
+[5535] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0xb7
+[5545] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x91
+[5555] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x6f
+[5555] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x6f
+[5565] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x62
+[5565] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x62
+[5575] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xe5
+[5575] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xe5
+[5575] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xe5
+[5585] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xfe
+[5585] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xfe
+[5585] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xfe
+[5585] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xfe
+[5595] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xcd
+[5605] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x20
+[5615] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x3f
+[5625] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x4a
+[5625] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x4a
+[5635] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x70
+[5635] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x70
+[5645] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0xab
+[5645] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0xab
+[5655] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x23
+[5665] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x9d
+[5665] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x9d
+[5665] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x9d
+[5665] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x9d
+[5675] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xe0
+[5675] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xe0
+[5675] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xe0
+[5675] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xe0
+[5685] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x5
+[5685] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x5
+[5695] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x2a
+[5695] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x2a
+[5695] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x2a
+[5695] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x2a
+[5705] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x43
+[5705] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x43
+[5715] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xc2
+[5715] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xc2
+[5715] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xc2
+[5725] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x39
+[5725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x39
+[5735] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x12
+[5735] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x12
+[5745] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x46
+[5755] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0xfe
+[5755] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0xfe
+[5765] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x56
+[5765] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x56
+[5765] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x56
+[5765] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x56
+[5775] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x7b
+[5775] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x7b
+[5785] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x8e
+[5785] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x8e
+[5795] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x54
+[5805] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0xe2
+[5805] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0xe2
+[5815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xe8
+[5825] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x60
+[5825] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x60
+[5835] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xfe
+[5845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x54
+[5855] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x58
+[5865] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xaa
+[5865] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xaa
+[5875] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x9f
+[5875] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x9f
+[5875] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x9f
+[5875] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x9f
+[5885] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x6c
+[5885] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x6c
+[5895] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xf1
+[5895] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xf1
+[5905] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x3f
+[5915] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x91
+[5915] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x91
+[5915] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x91
+[5915] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x91
+[5925] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x1f
+[5935] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xda
+[5945] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xf0
+[5945] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xf0
+[5955] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0xaf
+[5955] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0xaf
+[5965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x2a
+[5965] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x2a
+[5965] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x2a
+[5975] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x23
+[5975] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x23
+[5975] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x23
+[5985] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xd8
+[5985] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xd8
+[5985] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xd8
+[5985] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xd8
+[5995] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x89
+[6005] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x6f
+[6015] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x55
+[6015] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x55
+[6025] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x7b
+[6035] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0xf7
+[6035] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0xf7
+[6045] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x87
+[6055] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xb6
+[6065] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xe9
+[6065] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xe9
+[6065] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xe9
+[6065] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xe9
+[6075] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0xb5
+[6075] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0xb5
+[6085] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x8e
+[6095] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x68
+[6095] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x68
+[6105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x37
+[6115] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x3e
+[6115] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x3e
+[6125] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x4
+[6135] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xfe
+[6145] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xc8
+[6155] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x91
+[6155] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x91
+[6155] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x91
+[6155] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x91
+[6165] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x9f
+[6165] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x9f
+[6175] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xab
+[6175] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xab
+[6175] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xab
+[6175] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xab
+[6185] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xeb
+[6195] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0xf0
+[6205] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x37
+[6205] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x37
+[6215] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xaf
+[6215] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xaf
+[6215] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xaf
+[6225] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x8b
+[6235] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x51
+[6235] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x51
+[6245] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x76
+[6255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0xda
+[6255] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0xda
+[6265] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x99
+[6275] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x6d
+[6285] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x9
+[6285] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x9
+[6285] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x9
+[6285] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x9
+[6295] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x6a
+[6305] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x41
+[6305] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x41
+[6315] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xde
+[6325] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x6d
+[6325] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x6d
+[6335] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xaa
+[6335] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xaa
+[6335] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xaa
+[6335] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xaa
+[6345] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xd8
+[6355] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x85
+[6355] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x85
+[6365] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x75
+[6365] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x75
+[6365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x75
+[6375] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x77
+[6375] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x77
+[6385] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xd0
+[6385] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xd0
+[6385] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xd0
+[6395] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x47
+[6405] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x5
+[6415] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x2e
+[6415] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x2e
+[6425] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xdb
+[6425] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xdb
+[6425] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xdb
+[6435] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x7e
+[6435] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x7e
+[6435] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x7e
+[6445] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x15
+[6445] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x15
+[6455] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xd
+[6455] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xd
+[6455] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xd
+[6465] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xd2
+[6465] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xd2
+[6475] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x89
+[6475] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x89
+[6475] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x89
+[6475] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x89
+[6485] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0xbc
+[6485] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0xbc
+[6495] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x91
+[6495] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x91
+[6495] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x91
+[6505] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xd6
+[6515] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0xba
+[6525] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x16
+[6535] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xb3
+[6545] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x4c
+[6545] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x4c
+[6545] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x4c
+[6545] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x4c
+[6555] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x7f
+[6555] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x7f
+[6565] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xca
+[6565] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xca
+[6575] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x1e
+[6585] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xfb
+[6595] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xf
+[6595] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xf
+[6595] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xf
+[6595] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xf
+[6605] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x3b
+[6605] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x3b
+[6615] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0xaf
+[6625] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x19
+[6625] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x19
+[6625] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x19
+[6625] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x19
+[6635] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x8e
+[6635] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x8e
+[6635] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x8e
+[6645] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x40
+[6655] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x54
+[6655] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x54
+[6655] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x54
+[6655] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x54
+[6665] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0x4d
+[6675] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x28
+[6685] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x21
+[6695] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x8b
+[6705] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xf3
+[6715] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0xdd
+[6725] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0xaa
+[6725] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0xaa
+[6725] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0xaa
+[6725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0xaa
+[6735] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xcb
+[6735] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xcb
+[6745] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xcb
+[6755] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0xcc
+[6755] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0xcc
+[6765] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x8e
+[6775] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xcc
+[6775] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xcc
+[6785] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x2f
+[6785] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x2f
+[6795] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x21
+[6795] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x21
+[6805] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xa0
+[6815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x49
+[6815] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x49
+[6825] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x70
+[6825] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x70
+[6825] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x70
+[6825] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x70
+[6835] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x9b
+[6845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x8c
+[6845] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x8c
+[6845] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x8c
+[6845] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x8c
+[6855] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x76
+[6865] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0xf5
+[6865] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0xf5
+[6875] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x6f
+[6875] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x6f
+[6875] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x6f
+[6875] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x6f
+[6885] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x11
+[6885] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x11
+[6895] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0xa2
+[6905] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x5f
+[6905] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x5f
+[6915] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xf6
+[6915] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xf6
+[6925] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x48
+[6935] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x76
+[6935] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x76
+[6945] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x8a
+[6945] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x8a
+[6945] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x8a
+[6945] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x8a
+[6955] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x98
+[6965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xae
+[6975] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x78
+[6985] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x53
+[6995] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0xfc
+[6995] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0xfc
+[7005] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xa4
+[7015] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xb4
+[7025] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x7b
+[7025] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x7b
+[7035] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x65
+[7035] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x65
+[7045] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x3d
+[7055] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xea
+[7055] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xea
+[7055] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xea
+[7055] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xea
+[7065] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x7
+[7065] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x7
+[7065] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x7
+[7075] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x46
+[7075] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x46
+[7085] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x61
+[7085] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x61
+[7095] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x28
+[7105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x44
+[7105] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x44
+[7115] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0xa0
+[7115] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0xa0
+[7115] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0xa0
+[7115] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0xa0
+[7125] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xd0
+[7135] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0xd4
+[7135] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0xd4
+[7145] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0x7f
+[7145] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0x7f
+[7155] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x8
+[7155] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x8
+[7155] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x8
+[7165] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x42
+[7165] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x42
+[7175] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x73
+[7185] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0x9f
+[7185] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0x9f
+[7195] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x2d
+[7205] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0x88
+[7205] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0x88
+[7205] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0x88
+[7215] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xb
+[7215] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xb
+[7215] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xb
+[7215] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xb
+[7225] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x66
+[7225] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x66
+[7225] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x66
+[7235] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x6a
+[7235] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x6a
+[7235] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x6a
+[7235] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x6a
+[7245] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x92
+[7245] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x92
+[7255] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x98
+[7255] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x98
+[7255] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x98
+[7265] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xa
+[7265] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xa
+[7275] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0100 data=0x98
+[7285] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x5c
+[7285] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x5c
+[7295] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0x3d
+[7295] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0x3d
+[7295] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0x3d
+[7305] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xac
+[7315] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x83
+[7315] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x83
+[7315] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x83
+[7315] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x83
+[7325] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0x52
+[7325] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0x52
+[7335] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0001 data=0x66
+[7345] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x74
+[7345] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x74
+[7355] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x11
+[7355] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x11
+[7355] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x11
+[7365] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xd0
+[7365] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xd0
+[7375] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1010 data=0x9f
+[7375] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1010 data=0x9f
+[7385] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x28
+[7395] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x25
+[7395] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x25
+[7395] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x25
+[7405] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xab
+[7415] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x7f
+[7415] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x7f
+[7425] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0x6f
+[7435] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x1c
+[7445] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x46
+[7455] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xdb
+[7455] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xdb
+[7455] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xdb
+[7455] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xdb
+[7465] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xb9
+[7475] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x2c
+[7485] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xe3
+[7485] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xe3
+[7485] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xe3
+[7495] vc0.agt.mon observed packet on OUT0: src=0100 tgt=0011 data=0x11
+[7495] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0011 data=0x11
+[7505] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xbc
+[7505] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xbc
+[7505] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xbc
+[7505] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xbc
+[7515] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x50
+[7515] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x50
+[7515] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x50
+[7515] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x50
+[7525] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xd0
+[7535] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x51
+[7535] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x51
+[7535] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x51
+[7535] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x51
+[7545] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xde
+[7545] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xde
+[7555] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x6b
+[7555] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x6b
+[7555] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x6b
+[7565] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xfe
+[7565] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xfe
+[7575] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x74
+[7585] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0001 data=0xcb
+[7595] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xcd
+[7595] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xcd
+[7605] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0x60
+[7615] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0xb6
+[7625] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0x8a
+[7635] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0x91
+[7635] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0x91
+[7645] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1111 data=0x33
+[7645] vc1.agt.mon observed packet on OUT1: src=0010 tgt=1111 data=0x33
+[7645] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1111 data=0x33
+[7645] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1111 data=0x33
+[7655] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xa2
+[7655] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xa2
+[7655] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xa2
+[7665] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x4b
+[7665] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x4b
+[7665] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x4b
+[7675] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0110 data=0xa7
+[7675] vc2.agt.mon observed packet on OUT2: src=0001 tgt=0110 data=0xa7
+[7685] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xd
+[7695] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x79
+[7695] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x79
+[7695] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x79
+[7695] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x79
+[7705] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x3e
+[7705] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x3e
+[7705] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x3e
+[7705] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x3e
+[7715] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0x40
+[7725] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1101 data=0xcc
+[7725] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1101 data=0xcc
+[7725] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1101 data=0xcc
+[7735] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1011 data=0xd5
+[7735] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1011 data=0xd5
+[7735] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1011 data=0xd5
+[7745] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x70
+[7745] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x70
+[7755] vc1.agt.mon observed packet on OUT1: src=0001 tgt=0010 data=0x72
+[7765] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0xb7
+[7765] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0xb7
+[7775] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1000 data=0x92
+[7785] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0101 data=0xae
+[7785] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0101 data=0xae
+[7795] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x85
+[7795] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x85
+[7805] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x9d
+[7805] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x9d
+[7815] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xd8
+[7815] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xd8
+[7815] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xd8
+[7815] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xd8
+[7825] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0x65
+[7825] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0x65
+[7825] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0x65
+[7835] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1000 data=0xe1
+[7845] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0xb0
+[7855] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0x46
+[7855] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0x46
+[7855] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0x46
+[7855] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0x46
+[7865] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xa4
+[7865] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xa4
+[7875] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0x77
+[7875] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0x77
+[7875] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0x77
+[7885] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1000 data=0xbb
+[7895] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xa6
+[7895] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xa6
+[7905] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0110 data=0xad
+[7905] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0110 data=0xad
+[7915] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xe7
+[7915] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xe7
+[7915] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xe7
+[7925] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0101 data=0xc2
+[7925] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0101 data=0xc2
+[7935] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x5
+[7945] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0100 data=0xc0
+[7955] vc0.agt.mon observed packet on OUT0: src=0001 tgt=1111 data=0x2c
+[7955] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1111 data=0x2c
+[7955] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1111 data=0x2c
+[7955] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1111 data=0x2c
+[7965] vc0.agt.mon observed packet on OUT0: src=0010 tgt=1001 data=0x56
+[7965] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1001 data=0x56
+[7975] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x89
+[7985] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0xe1
+[7985] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0xe1
+[7985] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0xe1
+[7985] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0xe1
+[7995] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1110 data=0xdd
+[7995] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1110 data=0xdd
+[7995] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1110 data=0xdd
+[8005] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x18
+[8015] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0xb2
+[8015] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0xb2
+[8025] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0010 data=0xf2
+[8035] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0x3c
+[8035] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0x3c
+[8045] vc2.agt.mon observed packet on OUT2: src=0010 tgt=1100 data=0x42
+[8045] vc3.agt.mon observed packet on OUT3: src=0010 tgt=1100 data=0x42
+[8055] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1111 data=0xfd
+[8055] vc1.agt.mon observed packet on OUT1: src=0100 tgt=1111 data=0xfd
+[8055] vc2.agt.mon observed packet on OUT2: src=0100 tgt=1111 data=0xfd
+[8055] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1111 data=0xfd
+[8065] vc0.agt.mon observed packet on OUT0: src=1000 tgt=1111 data=0x7e
+[8065] vc1.agt.mon observed packet on OUT1: src=1000 tgt=1111 data=0x7e
+[8065] vc2.agt.mon observed packet on OUT2: src=1000 tgt=1111 data=0x7e
+[8065] vc3.agt.mon observed packet on OUT3: src=1000 tgt=1111 data=0x7e
+[8075] vc2.agt.mon observed packet on OUT2: src=0001 tgt=1100 data=0x72
+[8075] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1100 data=0x72
+[8085] vc2.agt.mon observed packet on OUT2: src=0010 tgt=0100 data=0x6
+[8095] vc0.agt.mon observed packet on OUT0: src=0100 tgt=1001 data=0x50
+[8095] vc3.agt.mon observed packet on OUT3: src=0100 tgt=1001 data=0x50
+[8105] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0011 data=0x98
+[8105] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0011 data=0x98
+[8115] vc1.agt.mon observed packet on OUT1: src=0001 tgt=1010 data=0xcb
+[8115] vc3.agt.mon observed packet on OUT3: src=0001 tgt=1010 data=0xcb
+[8125] vc0.agt.mon observed packet on OUT0: src=0010 tgt=0001 data=0x2a
+[8135] vc1.agt.mon observed packet on OUT1: src=0100 tgt=0010 data=0x45
+[8145] vc0.agt.mon observed packet on OUT0: src=1000 tgt=0111 data=0xfd
+[8145] vc1.agt.mon observed packet on OUT1: src=1000 tgt=0111 data=0xfd
+[8145] vc2.agt.mon observed packet on OUT2: src=1000 tgt=0111 data=0xfd
+[8155] SUCCESS: Drain complete after 405 cycles.
+---------------------------------------------------
+
+---------------------------------------------------
+CHECKER REPORT: checker
+  Total Matched:    1621
+  Total Mismatches: 0
+  Pending Packets:  0
+  RESULT: TEST PASSED
+---------------------------------------------------
+
+---------------------------------------------------
+$finish called from file "switch_test.sv", line 99.
+$finish at simulation time                 8155
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 8155
+CPU Time:      0.450 seconds;       Data structure size:   0.1Mb
+Wed Jan  7 22:37:50 2026

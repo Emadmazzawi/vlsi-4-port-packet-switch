@@ -1,0 +1,19 @@
+Design Module List
+
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 79.35  96.17  67.44  83.87  66.67  82.61 
+
+
+Total modules in report: 9
+-------------------------------------------------------------------------------
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME              
+ 67.71  95.83  50.00  75.00 --      50.00 switch_test       
+ 75.00 --     --      75.00 --     --     switch_assertions 
+ 80.34  86.84  78.57  83.90  66.67  85.71 switch_port       
+ 81.00 100.00  63.64  79.11 --      81.25 fifo_unit         
+ 82.26 100.00  60.00  83.33 --      85.71 arbiter_rr        
+ 87.50 --     --      87.50 --     --     port_if           
+100.00 100.00 --     --     --     --     router            
+100.00 100.00 --     100.00 --     100.00 output_mux        
+100.00 100.00 --     --     --     --     switch_4port      

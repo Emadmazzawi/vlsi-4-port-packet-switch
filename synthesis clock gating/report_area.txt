@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : switch_4port
+Version: W-2024.09-SP3
+Date   : Sat Jan 17 23:35:44 2026
+****************************************
+
+Number of ports:                          148
+Number of nets:                         29527
+Number of cells:                        29355
+Number of combinational cells:          11807
+Number of sequential cells:             17548
+Number of macros/black boxes:               0
+Number of buf/inv:                        929
+Number of references:                      89
+
+Combinational area:                  33576.49
+Buf/Inv area:                         2912.49
+Noncombinational area:              157127.07
+Macro/Black Box area:                    0.00
+
+Total cell area:                    190703.56
+1

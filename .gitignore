@@ -1,0 +1,7 @@
+*.vcd
+*.wlf
+*.fsdb
+*.log
+*.rpt
+work/
+slpp_all/

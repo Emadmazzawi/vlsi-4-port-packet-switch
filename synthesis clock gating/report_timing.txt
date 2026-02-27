@@ -1,0 +1,57 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : switch_4port
+Version: W-2024.09-SP3
+Date   : Sat Jan 17 23:35:44 2026
+****************************************
+
+  Startpoint: u_p1_fifo_pop_ptr_reg_3_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_p1_remaining_targets_reg_3_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Slow
+  Scenario: FUNC_Slow
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  u_p1_fifo_pop_ptr_reg_3_/CLK (SDFFARX1_HVT)      0.00      0.00 r
+  u_p1_fifo_pop_ptr_reg_3_/Q (SDFFARX1_HVT)        0.67      0.67 r
+  ctmi_126312/Y (AND3X2_HVT)                       2.07      2.74 r
+  ctmi_126334/Y (AND2X1_HVT)                       1.49      4.22 r
+  HFSBUF_429_18854/Y (NBUFFX8_HVT)                 0.38      4.60 r
+  HFSBUF_385_18853/Y (NBUFFX8_HVT)                 0.28      4.88 r
+  ctmi_126364/Y (AO222X1_LVT)                      0.17      5.05 r
+  ctmi_17072/Y (OR3X1_LVT)                         0.11      5.16 r
+  ctmi_17071/Y (AO221X1_LVT)                       0.14      5.30 r
+  ctmi_126354/Y (OR3X2_HVT)                        1.03      6.33 r
+  ctmi_126337/Y (OR4X1_HVT)                        1.91      8.24 r
+  ctmi_126214/Y (OA222X1_LVT)                      0.17      8.42 r
+  ctmi_126213/Y (AO222X1_LVT)                      0.18      8.59 r
+  HFSBUF_113_18343/Y (NBUFFX4_HVT)                 0.25      8.85 r
+  ctmi_126206/Y (AO22X1_LVT)                       0.10      8.95 r
+  u_p1_remaining_targets_reg_3_/D (SDFFARX1_HVT)   0.00      8.95 r
+  data arrival time                                          8.95
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  u_p1_remaining_targets_reg_3_/CLK (SDFFARX1_HVT)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.50      9.50
+  library setup time                              -0.39      9.11
+  data required time                                         9.11
+  ------------------------------------------------------------------------
+  data required time                                         9.11
+  data arrival time                                         -8.95
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.17
+
+
+1
